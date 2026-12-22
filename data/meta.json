@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "origin": {
+    "lon": 106.58,
+    "lat": 29.565
+  },
+  "terrain": {
+    "file": "terrain.bin",
+    "width": 768,
+    "height": 576,
+    "dtype": "int16",
+    "byteOrder": "little",
+    "unit": "meter",
+    "bbox": {
+      "west": 106.465,
+      "south": 29.508,
+      "east": 106.68,
+      "north": 29.642
+    },
+    "min": 139,
+    "max": 668,
+    "waterLevel": 168
+  },
+  "buildings": {
+    "file": "buildings.bin",
+    "count": 3855,
+    "bbox": {
+      "west": 106.5,
+      "south": 29.535,
+      "east": 106.645,
+      "north": 29.615
+    },
+    "layout": "逐栋顺序排列，小端：uint16 顶点数量 → float32 高度（米）→ float32 种子（0-1）→ 顶点数量 × (float32 x, float32 z)；记录头 10 字节，非 4 字节对齐，须用 DataView 读取；坐标为本地米制（原点见 origin，x 向东为正、z 向南为正），轮廓不含闭合重复顶点，俯视逆时针（顶面法线朝 +Y）"
+  }
+}
